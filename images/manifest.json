@@ -1,21 +1,17 @@
----
-layout: none
-permalink: /images/manifest.json
----
 {
-	"name": {{ site.title | jsonify }},
-	"short_name": {{ site.name | jsonify }},
-	"description": {{ site.description | jsonify }},
-	"start_url": "{{ site.baseurl | default: '/' }}",
-	"lang": {{ site.locale | default: "en" | jsonify }},
+	"name": "Lulu An",
+	"short_name": "Lulu An",
+	"description": "Lulu An, Ph.D. candidate in economics at Beijing Normal University. Labor economics, field experiments, discrimination.",
+	"start_url": "/",
+	"lang": "en-US",
 	"icons": [
 		{
-			"src": {{ "/images/favicon-192x192.png" | relative_url | jsonify }},
+			"src": "/images/favicon-192x192.png",
 			"sizes": "192x192",
 			"type": "image/png"
 		},
 		{
-			"src": {{ "/images/favicon-512x512.png" | relative_url | jsonify }},
+			"src": "/images/favicon-512x512.png",
 			"sizes": "512x512",
 			"type": "image/png"
 		}

@@ -1,5 +1,3 @@
-# Lulu An — academic website
+# anll755.github.io
 
-Built with the [Academic Pages](https://github.com/academicpages/academicpages.github.io) Jekyll template (MIT License).
-
-Edit content in `_pages/` (about.md = home, research.md, cv.md, zh.md) and site settings in `_config.yml`.
+Built site. Source files are on the `source` branch (Academic Pages template); rebuild with `bundle exec jekyll build` and copy `_site` here.
